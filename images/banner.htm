@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en-au">
+<head>
+<style>
+#rotator1{
+	width: 300px;
+	height: 90px;
+	cursor: pointer;
+}
+
+.myHeader {
+  text-align: center;
+  padding: 3px;
+  background-color: LightBlue;
+  color: rgb(78, 39, 248);
+}
+.myFooter {
+  text-align: center;
+  padding: 3px;
+  background-color: rgb(67, 248, 91);
+  color: rgb(81, 17, 83);
+}
+.myPic_border {
+    border: double;
+}
+a:link {
+  color: green;
+  text-decoration: none;
+}
+
+a:visited {
+  color: pink;
+  background-color: transparent;
+  text-decoration: none;
+}
+
+a:hover {
+  color: red;
+  background-color: transparent;
+  text-decoration: underline;
+}
+
+a:active {
+  color: yellow;
+  background-color: transparent;
+  text-decoration: underline;
+}
+</style>
+</head>
+<body>
+  <header class="myHeader">
+    <h1>Rotating Banner</h1>
+    <p>Posted by Richard</p>
+    <p>Some additional information here</p>
+    <div id = "rotator1_div"></div>
+  </header>
+  <p></p>
+  <script>
+    <!-- 
+        var rotator1imgs = new Array("native_flowers.png", "native_birds.png");
+        var rotator1alt = new Array("picture of flowers", "picture of birds");
+        var rotatorHtml = "";
+        var endJs = "";
+    
+        for(var img in rotator1imgs){
+            var thisImg = new Image();
+            thisImg.src = rotator1imgs[img];
+        }
+        var rotator1imgCt = 2;
+        var rotator1currentAd = 0;
+        var target = "";
+        var rotator1banner = document.getElementById('rotator1');
+        
+        function rotator1cycle() {
+            var rotatorHtml = "";
+            var endJs = "";
+            if (rotator1currentAd == rotator1imgCt) {
+                rotator1currentAd = 0;
+            }
+    
+                rotatorHtml += '<img src="' + rotator1imgs[rotator1currentAd] + '" alt = "' + rotator1alt[rotator1currentAd] + '" id="rotator1">' + endJs;
+        document.getElementById("rotator1_div").innerHTML = rotatorHtml;	
+            rotator1currentAd++;
+            window.setTimeout(rotator1cycle,3000);
+        }
+        rotator1cycle();
+    // -->
+    </script>
+    
+  <hr>
+  <h2>Links</h2>
+  <p>The following are examples of styled links</p>
+
+<h3>Styled links includes: link, visited link, hover link and active link</h3>
+
+<p><a href="https://google.com">Default Link to Google</a></p>
+
+<a href="#"><img class="myPic_border" src="link.png" alt="picture of a word link" title="link to nowhere"></a>
+
+<p><button onclick="document.location='https://google.com'">Button as link</button></p>
+
+
+<hr>
+<p>Footer starts below this line</p>
+<hr>
+<footer class="myFooter">
+  <p>Author: Richard Baranski</p>
+  <p><a href="mailto:richrad.baranski@tafensw.edu.au">Send email to Richard</a></p>
+<p><h2>Copyright 2025: &copy; Richard Baranski</h2>
+</footer>
+</body>
+</html>
